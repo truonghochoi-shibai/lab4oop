@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1780064136 source:d:\documents\lab4oop\cvector\src\cvector.cpp
+	"CVector.h"
+
+1780064137 d:\documents\lab4oop\cvector\include\cvector.h
+	<iostream>
+
+1780064127 source:d:\documents\lab4oop\cvector\src\main.cpp
+	"CVector.h"
+

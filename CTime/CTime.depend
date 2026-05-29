@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1779815760 source:d:\documents\lab4oop\ctime\src\main.cpp
+	"CTime.h"
+	<iostream>
+
+1779815560 d:\documents\lab4oop\ctime\include\ctime.h
+	<iostream>
+
+1779815560 source:d:\documents\lab4oop\ctime\src\ctime.cpp
+	"CTime.h"
+	<iostream>
+

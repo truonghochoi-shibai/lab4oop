@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1780071723 source:d:\documents\lab4oop\cdate\src\cdate.cpp
+	"CDate.h"
+
+1780071723 d:\documents\lab4oop\cdate\include\cdate.h
+	<iostream>
+
+1780071723 source:d:\documents\lab4oop\cdate\src\main.cpp
+	"CDate.h"
+

@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1779804197 source:d:\documents\lab4oop\phanso\src\phanso.cpp
+	"PhanSo.h"
+	<iostream>
+
+1779802059 d:\documents\lab4oop\phanso\include\phanso.h
+	<iostream>
+
+1779804314 source:d:\documents\lab4oop\phanso\src\main.cpp
+	"PhanSo.h"
+	<iostream>
+

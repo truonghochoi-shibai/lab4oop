@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1779528226 source:c:\users\dell\documents\lab4oop\sophuc\src\main.cpp
+	"SoPhuc.h"
+	<iostream>
+
+1779526678 c:\users\dell\documents\lab4oop\sophuc\include\sophuc.h
+	<iostream>
+
+1779528252 source:c:\users\dell\documents\lab4oop\sophuc\src\sophuc.cpp
+	"SoPhuc.h"
+	<iostream>
+
+1779595856 source:d:\documents\lab4oop\sophuc\src\main.cpp
+	"SoPhuc.h"
+	<iostream>
+
+1779802107 d:\documents\lab4oop\sophuc\include\sophuc.h
+	<iostream>
+
+1779596611 source:d:\documents\lab4oop\sophuc\src\sophuc.cpp
+	"SoPhuc.h"
+	<iostream>
+
